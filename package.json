@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "cron": "^4.3.0",
-    "lowdb": "^7.0.1",
+    "lowdb": "^8.0.0",
     "telegraf": "^4.16.3"
   }
 }
